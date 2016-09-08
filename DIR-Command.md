@@ -2,7 +2,7 @@
 *List the sub-directories(if any) and files(if any)*
 > DIR with no Attributes
 
-1. `dir`  : 
+*. `dir`  : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List all the files and directories inside root directory
 
