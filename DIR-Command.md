@@ -3,7 +3,7 @@
 > DIR with no Attributes
 
 1. `dir`  : 
-        List all the files and directories inside root directory
+...List all the files and directories inside root directory
 2. `dir directory_name` : List all the files and directories inside the sub-directory (with given name) of root directory 
 
 > DIR With Attributes
