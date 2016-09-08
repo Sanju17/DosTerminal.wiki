@@ -2,37 +2,37 @@
 *List the sub-directories(if any) and files(if any)*
 > DIR with no Attributes
 
-*. `dir`  : 
+* `dir`  : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List all the files and directories inside root directory
 
-2. `dir directory_name` : 
+* `dir directory_name` : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List all the files and directories inside the sub-directory (with given name) of root directory 
 
 > DIR With Attributes
 
-1. `dir -a` : 
+* `dir -a` : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(same as dir) List all the files and directories inside root directory
 
-2. `dir -d` : 
+* `dir -d` : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List only the directories, not the files
 
-3. `dir -f` : 
+* `dir -f` : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List only the files, not the directories
 
 
-4. `dir directory_name -a` : 
+* `dir directory_name -a` : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(same as dir directory_name) List all the files and directories inside the sub-directory (with given name) of root directory 
 
-5. `dir directory_name -d` : 
+* `dir directory_name -d` : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List only the directories, not the files inside the sub-directory (with given name) of root directory 
 
-6. `dir directory_name -f` : 
+* `dir directory_name -f` : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List only the files, not the directories inside the sub-directory (with given name) of root directory 
